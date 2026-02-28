@@ -1,0 +1,665 @@
+transaction_id,user_id,profile,timestamp,amount,merchant_category,category_type
+TXN459069,56,New User,2026-02-17 14:45:08.662275,9780000.0,Fashion,non_essential
+TXN993001,56,New User,2026-02-06 14:12:13.804113,6780000.0,Entertainment,non_essential
+TXN163919,56,New User,2026-02-28 14:11:01.102119,0.0,Utilities,essential
+TXN451729,56,New User,2026-02-28 14:11:46.641842,20000.0,Dining Out,non_essential
+TXN872246,USR001,Emotional Spender,2025-11-30 01:08:56.854269,89.72,Dining Out,non_essential
+TXN719176,USR001,Emotional Spender,2025-11-30 02:05:56.854269,47.55,Electronics,non_essential
+TXN127824,USR001,Emotional Spender,2025-11-30 04:38:56.854269,33.72,Healthcare,essential
+TXN460663,USR001,Emotional Spender,2025-11-30 18:54:56.854269,67.93,Rent,essential
+TXN996865,USR001,Emotional Spender,2025-12-01 07:05:56.854269,16.65,Rent,essential
+TXN321231,USR001,Emotional Spender,2025-12-02 06:04:56.854269,16.65,Rent,essential
+TXN214975,USR001,Emotional Spender,2025-12-02 23:55:56.854269,264.86,Gaming,non_essential
+TXN166613,USR001,Emotional Spender,2025-12-03 00:38:56.854269,117.62,Entertainment,non_essential
+TXN898975,USR001,Emotional Spender,2025-12-03 15:32:56.854269,34.14,Fashion,non_essential
+TXN656116,USR001,Emotional Spender,2025-12-03 22:49:56.854269,93.93,Electronics,non_essential
+TXN160738,USR001,Emotional Spender,2025-12-04 02:15:56.854269,34.35,Fashion,non_essential
+TXN867460,USR001,Emotional Spender,2025-12-04 03:05:56.854269,34.27,Gaming,non_essential
+TXN716886,USR001,Emotional Spender,2025-12-04 23:01:56.854269,69.54,Fashion,non_essential
+TXN170674,USR001,Emotional Spender,2025-12-05 02:14:56.854269,8.06,Gaming,non_essential
+TXN214576,USR001,Emotional Spender,2025-12-05 23:51:56.854269,9.73,Fashion,non_essential
+TXN542374,USR001,Emotional Spender,2025-12-06 00:08:56.854269,31.12,Entertainment,non_essential
+TXN947272,USR001,Emotional Spender,2025-12-06 01:28:56.854269,19.83,Gaming,non_essential
+TXN871476,USR001,Emotional Spender,2025-12-07 01:37:56.854269,74.76,Gaming,non_essential
+TXN515011,USR001,Emotional Spender,2025-12-08 00:16:56.854269,22.02,Dining Out,non_essential
+TXN888387,USR001,Emotional Spender,2025-12-08 01:20:56.854269,13.3,Entertainment,non_essential
+TXN176819,USR001,Emotional Spender,2025-12-08 03:06:56.854269,236.43,Electronics,non_essential
+TXN459536,USR001,Emotional Spender,2025-12-09 01:45:56.854269,43.56,Dining Out,non_essential
+TXN612262,USR001,Emotional Spender,2025-12-09 02:32:56.854269,58.41,Fashion,non_essential
+TXN374680,USR001,Emotional Spender,2025-12-09 08:40:56.854269,6.43,Utilities,essential
+TXN550664,USR001,Emotional Spender,2025-12-09 17:09:56.854269,12.99,Healthcare,essential
+TXN918011,USR001,Emotional Spender,2025-12-10 00:22:56.854269,61.0,Gaming,non_essential
+TXN582662,USR001,Emotional Spender,2025-12-10 21:52:56.854269,8.0,Utilities,essential
+TXN392136,USR001,Emotional Spender,2025-12-11 01:21:56.854269,79.5,Entertainment,non_essential
+TXN854377,USR001,Emotional Spender,2025-12-12 01:43:56.854269,29.94,Electronics,non_essential
+TXN437902,USR001,Emotional Spender,2025-12-13 02:41:56.854269,40.78,Electronics,non_essential
+TXN991014,USR001,Emotional Spender,2025-12-13 19:39:56.854269,12.41,Transport,essential
+TXN545798,USR001,Emotional Spender,2025-12-14 03:49:56.854269,348.03,Gaming,non_essential
+TXN888295,USR001,Emotional Spender,2025-12-14 23:16:56.854269,53.87,Entertainment,non_essential
+TXN757193,USR001,Emotional Spender,2025-12-15 00:31:56.854269,18.96,Electronics,non_essential
+TXN384913,USR001,Emotional Spender,2025-12-15 01:15:56.854269,124.28,Fashion,non_essential
+TXN600149,USR001,Emotional Spender,2025-12-15 17:24:56.854269,16.11,Electronics,non_essential
+TXN976325,USR001,Emotional Spender,2025-12-15 18:54:56.854269,23.74,Transport,essential
+TXN130434,USR001,Emotional Spender,2025-12-15 23:31:56.854269,7.69,Entertainment,non_essential
+TXN171951,USR001,Emotional Spender,2025-12-17 02:41:56.854269,14.47,Dining Out,non_essential
+TXN801978,USR001,Emotional Spender,2025-12-17 08:30:56.854269,23.51,Utilities,essential
+TXN831059,USR001,Emotional Spender,2025-12-18 02:06:56.854269,114.26,Dining Out,non_essential
+TXN322423,USR001,Emotional Spender,2025-12-19 15:31:56.854269,64.8,Dining Out,non_essential
+TXN682144,USR001,Emotional Spender,2025-12-19 23:31:56.854269,48.64,Entertainment,non_essential
+TXN859782,USR001,Emotional Spender,2025-12-20 23:17:56.854269,40.4,Entertainment,non_essential
+TXN232413,USR001,Emotional Spender,2025-12-21 10:44:56.854269,6.15,Rent,essential
+TXN457256,USR001,Emotional Spender,2025-12-21 14:28:56.854269,11.29,Transport,essential
+TXN189318,USR001,Emotional Spender,2025-12-21 23:19:56.854269,34.44,Electronics,non_essential
+TXN929151,USR001,Emotional Spender,2025-12-22 01:38:56.854269,157.14,Electronics,non_essential
+TXN576086,USR001,Emotional Spender,2025-12-22 23:44:56.854269,76.99,Fashion,non_essential
+TXN929683,USR001,Emotional Spender,2025-12-23 00:50:56.854269,9.36,Fashion,non_essential
+TXN362529,USR001,Emotional Spender,2025-12-23 22:38:56.854269,75.5,Fashion,non_essential
+TXN121753,USR001,Emotional Spender,2025-12-23 23:37:56.854269,37.15,Electronics,non_essential
+TXN783157,USR001,Emotional Spender,2025-12-24 03:33:56.854269,27.75,Entertainment,non_essential
+TXN221552,USR001,Emotional Spender,2025-12-24 20:20:56.854269,32.76,Rent,essential
+TXN350921,USR001,Emotional Spender,2025-12-25 14:51:56.854269,153.09,Electronics,non_essential
+TXN218972,USR001,Emotional Spender,2025-12-25 17:53:56.854269,42.31,Utilities,essential
+TXN851413,USR001,Emotional Spender,2025-12-25 19:59:56.854269,23.59,Entertainment,non_essential
+TXN882544,USR001,Emotional Spender,2025-12-26 02:32:56.854269,40.08,Electronics,non_essential
+TXN678727,USR001,Emotional Spender,2025-12-26 16:21:56.854269,26.18,Rent,essential
+TXN433632,USR001,Emotional Spender,2025-12-26 22:02:56.854269,144.83,Entertainment,non_essential
+TXN205239,USR001,Emotional Spender,2025-12-27 07:21:56.854269,13.69,Healthcare,essential
+TXN667296,USR001,Emotional Spender,2025-12-28 01:55:56.854269,45.35,Entertainment,non_essential
+TXN883041,USR001,Emotional Spender,2025-12-28 02:14:56.854269,18.06,Fashion,non_essential
+TXN274446,USR001,Emotional Spender,2025-12-28 03:28:56.854269,16.51,Gaming,non_essential
+TXN493049,USR001,Emotional Spender,2025-12-28 06:22:56.854269,123.04,Fashion,non_essential
+TXN462351,USR001,Emotional Spender,2025-12-29 00:28:56.854269,211.93,Gaming,non_essential
+TXN986365,USR001,Emotional Spender,2025-12-29 02:29:56.854269,50.8,Fashion,non_essential
+TXN348728,USR001,Emotional Spender,2025-12-29 03:06:56.854269,148.94,Entertainment,non_essential
+TXN108491,USR001,Emotional Spender,2025-12-29 08:17:56.854269,78.39,Entertainment,non_essential
+TXN400096,USR001,Emotional Spender,2025-12-29 12:53:56.854269,11.99,Transport,essential
+TXN926918,USR001,Emotional Spender,2025-12-29 22:19:56.854269,78.37,Gaming,non_essential
+TXN310548,USR001,Emotional Spender,2025-12-30 02:11:56.854269,254.18,Entertainment,non_essential
+TXN626169,USR001,Emotional Spender,2025-12-30 03:33:56.854269,52.68,Fashion,non_essential
+TXN336574,USR001,Emotional Spender,2025-12-30 12:48:56.854269,261.03,Dining Out,non_essential
+TXN805511,USR001,Emotional Spender,2025-12-30 20:23:56.854269,2.47,Transport,essential
+TXN807617,USR001,Emotional Spender,2025-12-30 22:06:56.854269,124.2,Fashion,non_essential
+TXN739717,USR001,Emotional Spender,2025-12-30 23:20:56.854269,59.56,Electronics,non_essential
+TXN835132,USR001,Emotional Spender,2025-12-31 00:58:56.854269,40.49,Entertainment,non_essential
+TXN139019,USR001,Emotional Spender,2025-12-31 01:02:56.854269,59.85,Dining Out,non_essential
+TXN663658,USR001,Emotional Spender,2025-12-31 02:15:56.854269,7.48,Gaming,non_essential
+TXN715870,USR001,Emotional Spender,2025-12-31 03:26:56.854269,43.83,Electronics,non_essential
+TXN134305,USR001,Emotional Spender,2025-12-31 07:17:56.854269,26.73,Transport,essential
+TXN964226,USR001,Emotional Spender,2025-12-31 17:54:56.854269,65.52,Groceries,essential
+TXN925206,USR001,Emotional Spender,2025-12-31 22:08:56.854269,32.52,Dining Out,non_essential
+TXN326441,USR001,Emotional Spender,2026-01-01 00:37:56.854269,24.33,Dining Out,non_essential
+TXN390743,USR001,Emotional Spender,2026-01-01 02:00:56.854269,33.06,Electronics,non_essential
+TXN439498,USR001,Emotional Spender,2026-01-01 09:37:56.854269,41.78,Utilities,essential
+TXN541409,USR001,Emotional Spender,2026-01-01 10:47:56.854269,26.13,Utilities,essential
+TXN580292,USR001,Emotional Spender,2026-01-01 19:19:56.854269,32.14,Electronics,non_essential
+TXN819425,USR001,Emotional Spender,2026-01-01 21:27:56.854269,91.22,Entertainment,non_essential
+TXN184714,USR001,Emotional Spender,2026-01-01 22:04:56.854269,60.16,Entertainment,non_essential
+TXN713799,USR001,Emotional Spender,2026-01-02 00:40:56.854269,143.83,Electronics,non_essential
+TXN972176,USR001,Emotional Spender,2026-01-02 23:05:56.854269,27.06,Gaming,non_essential
+TXN236435,USR001,Emotional Spender,2026-01-03 00:51:56.854269,39.34,Fashion,non_essential
+TXN289179,USR001,Emotional Spender,2026-01-04 05:01:56.854269,36.89,Fashion,non_essential
+TXN185544,USR001,Emotional Spender,2026-01-05 02:43:56.854269,12.64,Gaming,non_essential
+TXN108060,USR001,Emotional Spender,2026-01-05 15:03:56.854269,25.45,Healthcare,essential
+TXN685864,USR001,Emotional Spender,2026-01-06 00:32:56.854269,70.88,Dining Out,non_essential
+TXN119651,USR001,Emotional Spender,2026-01-06 03:27:56.854269,54.88,Gaming,non_essential
+TXN449247,USR001,Emotional Spender,2026-01-06 22:14:56.854269,43.18,Fashion,non_essential
+TXN303322,USR001,Emotional Spender,2026-01-07 00:32:56.854269,13.26,Electronics,non_essential
+TXN417530,USR001,Emotional Spender,2026-01-08 00:40:56.854269,35.85,Entertainment,non_essential
+TXN775981,USR001,Emotional Spender,2026-01-08 06:04:56.854269,15.27,Rent,essential
+TXN188425,USR001,Emotional Spender,2026-01-08 22:45:56.854269,24.48,Fashion,non_essential
+TXN649525,USR001,Emotional Spender,2026-01-09 00:28:56.854269,46.47,Entertainment,non_essential
+TXN528625,USR001,Emotional Spender,2026-01-09 02:24:56.854269,81.78,Fashion,non_essential
+TXN686072,USR001,Emotional Spender,2026-01-09 22:19:56.854269,360.03,Gaming,non_essential
+TXN726258,USR001,Emotional Spender,2026-01-10 23:08:56.854269,65.01,Electronics,non_essential
+TXN273580,USR001,Emotional Spender,2026-01-11 01:51:56.854269,70.64,Electronics,non_essential
+TXN740255,USR001,Emotional Spender,2026-01-11 03:28:56.854269,50.68,Dining Out,non_essential
+TXN489244,USR001,Emotional Spender,2026-01-11 22:55:56.854269,8.01,Entertainment,non_essential
+TXN187949,USR001,Emotional Spender,2026-01-12 00:18:56.854269,53.17,Gaming,non_essential
+TXN347231,USR001,Emotional Spender,2026-01-12 10:23:56.854269,21.08,Healthcare,essential
+TXN971482,USR001,Emotional Spender,2026-01-12 19:44:56.854269,641.14,Entertainment,non_essential
+TXN975522,USR001,Emotional Spender,2026-01-12 23:13:56.854269,45.04,Fashion,non_essential
+TXN543814,USR001,Emotional Spender,2026-01-13 00:33:56.854269,73.81,Electronics,non_essential
+TXN150068,USR001,Emotional Spender,2026-01-13 01:07:56.854269,52.74,Fashion,non_essential
+TXN165858,USR001,Emotional Spender,2026-01-13 02:29:56.854269,16.97,Electronics,non_essential
+TXN117233,USR001,Emotional Spender,2026-01-13 03:34:56.854269,171.2,Electronics,non_essential
+TXN296412,USR001,Emotional Spender,2026-01-13 08:26:56.854269,36.65,Healthcare,essential
+TXN868544,USR001,Emotional Spender,2026-01-13 22:15:56.854269,120.43,Fashion,non_essential
+TXN146489,USR001,Emotional Spender,2026-01-14 00:08:56.854269,21.99,Fashion,non_essential
+TXN143941,USR001,Emotional Spender,2026-01-14 12:56:56.854269,61.7,Utilities,essential
+TXN918771,USR001,Emotional Spender,2026-01-14 18:22:56.854269,6.54,Rent,essential
+TXN938171,USR001,Emotional Spender,2026-01-14 19:07:56.854269,32.12,Rent,essential
+TXN556068,USR001,Emotional Spender,2026-01-15 20:39:56.854269,488.07,Fashion,non_essential
+TXN940010,USR001,Emotional Spender,2026-01-16 00:32:56.854269,20.28,Fashion,non_essential
+TXN919264,USR001,Emotional Spender,2026-01-16 02:43:56.854269,30.99,Electronics,non_essential
+TXN490084,USR001,Emotional Spender,2026-01-16 09:23:56.854269,21.75,Transport,essential
+TXN688956,USR001,Emotional Spender,2026-01-16 17:24:56.854269,13.43,Healthcare,essential
+TXN281043,USR001,Emotional Spender,2026-01-17 01:28:56.854269,11.58,Gaming,non_essential
+TXN942700,USR001,Emotional Spender,2026-01-17 22:29:56.854269,58.47,Fashion,non_essential
+TXN517500,USR001,Emotional Spender,2026-01-18 00:19:56.854269,18.87,Gaming,non_essential
+TXN644103,USR001,Emotional Spender,2026-01-18 22:22:56.854269,87.67,Dining Out,non_essential
+TXN782759,USR001,Emotional Spender,2026-01-19 17:16:56.854269,9.63,Healthcare,essential
+TXN773088,USR001,Emotional Spender,2026-01-19 21:18:56.854269,257.22,Electronics,non_essential
+TXN607774,USR001,Emotional Spender,2026-01-20 03:26:56.854269,24.95,Entertainment,non_essential
+TXN983791,USR001,Emotional Spender,2026-01-21 15:56:56.854269,15.52,Healthcare,essential
+TXN628750,USR001,Emotional Spender,2026-01-22 03:24:56.854269,123.16,Gaming,non_essential
+TXN596756,USR001,Emotional Spender,2026-01-22 18:51:56.854269,7.5,Rent,essential
+TXN512042,USR001,Emotional Spender,2026-01-22 22:10:56.854269,68.54,Fashion,non_essential
+TXN338596,USR001,Emotional Spender,2026-01-23 15:36:56.854269,57.15,Healthcare,essential
+TXN834549,USR001,Emotional Spender,2026-01-23 22:36:56.854269,10.94,Gaming,non_essential
+TXN258787,USR001,Emotional Spender,2026-01-23 23:26:56.854269,65.67,Fashion,non_essential
+TXN594514,USR001,Emotional Spender,2026-01-24 01:58:56.854269,70.8,Electronics,non_essential
+TXN403042,USR001,Emotional Spender,2026-01-24 23:49:56.854269,119.32,Fashion,non_essential
+TXN563864,USR001,Emotional Spender,2026-01-25 14:22:56.854269,7.47,Groceries,essential
+TXN153231,USR001,Emotional Spender,2026-01-25 22:15:56.854269,14.58,Dining Out,non_essential
+TXN814281,USR001,Emotional Spender,2026-01-26 02:06:56.854269,92.01,Entertainment,non_essential
+TXN784607,USR001,Emotional Spender,2026-01-26 04:26:56.854269,25.47,Utilities,essential
+TXN858243,USR001,Emotional Spender,2026-01-26 13:47:56.854269,24.54,Healthcare,essential
+TXN978292,USR001,Emotional Spender,2026-01-26 15:56:56.854269,77.2,Entertainment,non_essential
+TXN451317,USR001,Emotional Spender,2026-01-27 01:59:56.854269,27.66,Gaming,non_essential
+TXN617904,USR001,Emotional Spender,2026-01-27 02:33:56.854269,68.87,Electronics,non_essential
+TXN948102,USR001,Emotional Spender,2026-01-27 04:12:56.854269,25.39,Rent,essential
+TXN369761,USR001,Emotional Spender,2026-01-27 05:41:56.854269,11.34,Transport,essential
+TXN807160,USR001,Emotional Spender,2026-01-27 07:36:56.854269,89.36,Rent,essential
+TXN600646,USR001,Emotional Spender,2026-01-27 14:08:56.854269,29.34,Utilities,essential
+TXN800224,USR001,Emotional Spender,2026-01-27 23:03:56.854269,16.59,Dining Out,non_essential
+TXN626930,USR001,Emotional Spender,2026-01-28 00:43:56.854269,105.27,Entertainment,non_essential
+TXN700521,USR001,Emotional Spender,2026-01-29 03:12:56.854269,20.6,Electronics,non_essential
+TXN691303,USR001,Emotional Spender,2026-01-29 13:29:56.854269,37.7,Transport,essential
+TXN122827,USR001,Emotional Spender,2026-01-29 14:46:56.854269,50.75,Rent,essential
+TXN163182,USR001,Emotional Spender,2026-01-29 19:34:56.854269,10.42,Groceries,essential
+TXN528728,USR001,Emotional Spender,2026-01-29 21:18:56.854269,143.08,Gaming,non_essential
+TXN501058,USR001,Emotional Spender,2026-01-29 22:23:56.854269,82.5,Entertainment,non_essential
+TXN785280,USR001,Emotional Spender,2026-01-30 02:08:56.854269,124.22,Electronics,non_essential
+TXN233533,USR001,Emotional Spender,2026-01-30 04:33:56.854269,363.87,Entertainment,non_essential
+TXN806215,USR001,Emotional Spender,2026-01-30 07:29:56.854269,16.51,Rent,essential
+TXN116405,USR001,Emotional Spender,2026-01-30 17:49:56.854269,10.99,Healthcare,essential
+TXN804667,USR001,Emotional Spender,2026-01-30 19:38:56.854269,9.86,Transport,essential
+TXN345722,USR001,Emotional Spender,2026-01-30 21:28:56.854269,24.15,Entertainment,non_essential
+TXN867051,USR001,Emotional Spender,2026-01-31 01:52:56.854269,50.55,Dining Out,non_essential
+TXN649939,USR001,Emotional Spender,2026-01-31 18:50:56.854269,26.39,Transport,essential
+TXN352673,USR001,Emotional Spender,2026-01-31 21:30:56.854269,25.06,Healthcare,essential
+TXN160423,USR001,Emotional Spender,2026-01-31 23:58:56.854269,124.86,Entertainment,non_essential
+TXN778120,USR001,Emotional Spender,2026-02-01 03:21:56.854269,55.31,Dining Out,non_essential
+TXN804066,USR001,Emotional Spender,2026-02-01 12:46:56.854269,64.25,Healthcare,essential
+TXN890973,USR001,Emotional Spender,2026-02-01 18:47:56.854269,41.9,Gaming,non_essential
+TXN913185,USR001,Emotional Spender,2026-02-01 22:20:56.854269,828.96,Electronics,non_essential
+TXN373441,USR001,Emotional Spender,2026-02-02 12:01:56.854269,102.07,Dining Out,non_essential
+TXN761338,USR001,Emotional Spender,2026-02-03 17:53:56.854269,10.12,Utilities,essential
+TXN747847,USR001,Emotional Spender,2026-02-03 20:03:56.854269,8.53,Rent,essential
+TXN117538,USR001,Emotional Spender,2026-02-04 01:00:56.854269,88.45,Entertainment,non_essential
+TXN287974,USR001,Emotional Spender,2026-02-04 05:51:56.854269,43.66,Entertainment,non_essential
+TXN158840,USR001,Emotional Spender,2026-02-05 00:30:56.854269,111.5,Electronics,non_essential
+TXN999636,USR001,Emotional Spender,2026-02-05 03:36:56.854269,87.64,Fashion,non_essential
+TXN960556,USR001,Emotional Spender,2026-02-05 19:48:56.854269,18.95,Utilities,essential
+TXN975194,USR001,Emotional Spender,2026-02-05 22:36:56.854269,23.41,Dining Out,non_essential
+TXN909676,USR001,Emotional Spender,2026-02-06 23:05:56.854269,12.0,Entertainment,non_essential
+TXN508548,USR001,Emotional Spender,2026-02-07 03:47:56.854269,34.93,Dining Out,non_essential
+TXN382870,USR001,Emotional Spender,2026-02-07 06:48:56.854269,39.85,Rent,essential
+TXN686716,USR001,Emotional Spender,2026-02-07 18:46:56.854269,23.84,Groceries,essential
+TXN415759,USR001,Emotional Spender,2026-02-07 22:17:56.854269,15.71,Dining Out,non_essential
+TXN414313,USR001,Emotional Spender,2026-02-08 00:26:56.854269,64.92,Fashion,non_essential
+TXN755395,USR001,Emotional Spender,2026-02-08 02:46:56.854269,80.26,Dining Out,non_essential
+TXN943135,USR001,Emotional Spender,2026-02-08 07:24:56.854269,9.9,Healthcare,essential
+TXN936433,USR001,Emotional Spender,2026-02-09 10:28:56.854269,63.67,Dining Out,non_essential
+TXN520274,USR001,Emotional Spender,2026-02-09 22:37:56.854269,57.87,Entertainment,non_essential
+TXN769180,USR001,Emotional Spender,2026-02-10 03:38:56.854269,17.41,Electronics,non_essential
+TXN812565,USR001,Emotional Spender,2026-02-10 22:49:56.854269,78.08,Entertainment,non_essential
+TXN190025,USR001,Emotional Spender,2026-02-11 02:58:56.854269,95.66,Entertainment,non_essential
+TXN427040,USR001,Emotional Spender,2026-02-11 03:22:56.854269,161.27,Dining Out,non_essential
+TXN459743,USR001,Emotional Spender,2026-02-11 12:54:56.854269,156.62,Gaming,non_essential
+TXN771590,USR001,Emotional Spender,2026-02-11 22:11:56.854269,13.77,Dining Out,non_essential
+TXN837945,USR001,Emotional Spender,2026-02-12 05:48:56.854269,9.49,Rent,essential
+TXN420214,USR001,Emotional Spender,2026-02-13 03:15:56.854269,91.38,Gaming,non_essential
+TXN784793,USR001,Emotional Spender,2026-02-14 00:32:56.854269,91.27,Electronics,non_essential
+TXN388204,USR001,Emotional Spender,2026-02-14 07:02:56.854269,91.38,Fashion,non_essential
+TXN133796,USR001,Emotional Spender,2026-02-14 23:19:56.854269,2572.75,Dining Out,non_essential
+TXN162165,USR001,Emotional Spender,2026-02-16 03:58:56.854269,96.63,Entertainment,non_essential
+TXN580718,USR001,Emotional Spender,2026-02-17 03:46:56.854269,169.96,Gaming,non_essential
+TXN230272,USR001,Emotional Spender,2026-02-17 20:01:56.854269,43.09,Transport,essential
+TXN822040,USR001,Emotional Spender,2026-02-17 22:12:56.854269,104.73,Entertainment,non_essential
+TXN542828,USR001,Emotional Spender,2026-02-18 21:55:56.854269,15.61,Groceries,essential
+TXN428572,USR001,Emotional Spender,2026-02-19 00:06:56.854269,116.63,Gaming,non_essential
+TXN730193,USR001,Emotional Spender,2026-02-20 02:35:56.854269,25.21,Dining Out,non_essential
+TXN373383,USR001,Emotional Spender,2026-02-20 14:01:29.916796,1670000.0,Gaming,non_essential
+TXN118936,USR001,Emotional Spender,2026-02-20 14:01:53.460809,1670003.0,Fashion,non_essential
+TXN759475,USR001,Emotional Spender,2026-02-20 14:02:34.448901,1670003.0,Fashion,non_essential
+TXN483162,USR001,Emotional Spender,2026-02-21 01:26:56.854269,43.09,Electronics,non_essential
+TXN715895,USR001,Emotional Spender,2026-02-21 03:01:56.854269,33.6,Gaming,non_essential
+TXN400404,USR001,Emotional Spender,2026-02-21 06:32:56.854269,21.45,Transport,essential
+TXN356355,USR001,Emotional Spender,2026-02-22 00:03:56.854269,552.61,Dining Out,non_essential
+TXN738407,USR001,Emotional Spender,2026-02-22 01:39:56.854269,8.44,Entertainment,non_essential
+TXN113280,USR001,Emotional Spender,2026-02-22 02:07:56.854269,108.45,Dining Out,non_essential
+TXN166974,USR001,Emotional Spender,2026-02-22 16:33:56.854269,10.88,Fashion,non_essential
+TXN264951,USR001,Emotional Spender,2026-02-22 22:23:56.854269,34.06,Dining Out,non_essential
+TXN876764,USR001,Emotional Spender,2026-02-23 00:14:56.854269,162.22,Gaming,non_essential
+TXN594681,USR001,Emotional Spender,2026-02-23 02:02:56.854269,58.22,Dining Out,non_essential
+TXN437433,USR001,Emotional Spender,2026-02-23 07:14:56.854269,18.58,Entertainment,non_essential
+TXN396020,USR001,Emotional Spender,2026-02-23 18:55:56.854269,11.33,Transport,essential
+TXN913575,USR001,Emotional Spender,2026-02-24 03:49:56.854269,107.73,Entertainment,non_essential
+TXN463251,USR001,Emotional Spender,2026-02-24 08:34:56.854269,11.2,Utilities,essential
+TXN873935,USR001,Emotional Spender,2026-02-24 11:54:56.854269,23.88,Transport,essential
+TXN959793,USR001,Emotional Spender,2026-02-25 03:40:56.854269,57.14,Dining Out,non_essential
+TXN405844,USR001,Emotional Spender,2026-02-25 06:15:56.854269,11.93,Utilities,essential
+TXN262959,USR001,Emotional Spender,2026-02-25 14:06:56.854269,111.63,Healthcare,essential
+TXN226601,USR001,Emotional Spender,2026-02-25 15:26:56.854269,33.35,Rent,essential
+TXN838936,USR001,Emotional Spender,2026-02-25 21:52:56.854269,3.97,Rent,essential
+TXN195643,USR001,Emotional Spender,2026-02-25 23:09:56.854269,65.79,Fashion,non_essential
+TXN524035,USR001,Emotional Spender,2026-02-26 03:01:56.854269,28.17,Dining Out,non_essential
+TXN112537,USR001,Emotional Spender,2026-02-26 07:07:56.854269,39.72,Utilities,essential
+TXN307757,USR001,Emotional Spender,2026-02-26 08:08:56.854269,24.72,Dining Out,non_essential
+TXN235047,USR001,Emotional Spender,2026-02-26 16:51:56.854269,18.32,Transport,essential
+TXN144770,USR001,Emotional Spender,2026-02-26 17:07:56.854269,90.47,Fashion,non_essential
+TXN859620,USR001,Emotional Spender,2026-02-26 19:52:56.854269,129.77,Entertainment,non_essential
+TXN325146,USR001,Emotional Spender,2026-02-26 21:22:56.854269,7.69,Utilities,essential
+TXN743937,USR001,Emotional Spender,2026-02-26 23:02:56.854269,39.08,Dining Out,non_essential
+TXN677438,USR001,Emotional Spender,2026-02-27 01:56:56.854269,33.96,Entertainment,non_essential
+TXN773870,USR001,Emotional Spender,2026-02-27 03:12:56.854269,28.41,Entertainment,non_essential
+TXN904092,USR001,Emotional Spender,2026-02-27 22:22:56.854269,319.08,Electronics,non_essential
+TXN352867,USR001,Emotional Spender,2026-02-28 00:42:56.854269,81.86,Dining Out,non_essential
+TXN330069,USR001,Emotional Spender,2026-02-28 01:48:56.854269,15.47,Gaming,non_essential
+TXN855767,USR001,Emotional Spender,2026-02-28 13:42:50.178945,20.0,Electronics,non_essential
+TXN590787,USR001,Emotional Spender,2026-02-28 13:43:17.143506,20000.0,Entertainment,non_essential
+TXN600268,USR001,Emotional Spender,2026-02-28 14:01:14.616972,670000.0,Gaming,non_essential
+TXN424065,USR001,Emotional Spender,2026-02-28 16:34:56.854269,136.71,Entertainment,non_essential
+TXN120896,USR001,Emotional Spender,2026-02-28 18:14:56.854269,109.7,Healthcare,essential
+TXN236828,USR001,Emotional Spender,2026-02-28 20:51:56.854269,153.31,Dining Out,non_essential
+TXN122977,USR001,Emotional Spender,2026-02-28 22:03:56.854269,11.95,Fashion,non_essential
+TXN216308,USR001,Emotional Spender,2026-02-28 23:49:56.854269,33.64,Dining Out,non_essential
+TXN534130,USR002,Disciplined Saver,2025-12-02 06:10:56.854269,55.34,Transport,essential
+TXN434198,USR002,Disciplined Saver,2025-12-02 16:01:56.854269,14.1,Fashion,non_essential
+TXN831063,USR002,Disciplined Saver,2025-12-03 09:26:56.854269,28.65,Utilities,essential
+TXN963918,USR002,Disciplined Saver,2025-12-03 19:18:56.854269,37.33,Groceries,essential
+TXN800596,USR002,Disciplined Saver,2025-12-04 18:05:56.854269,12.64,Gaming,non_essential
+TXN738221,USR002,Disciplined Saver,2025-12-07 10:39:56.854269,19.15,Utilities,essential
+TXN490532,USR002,Disciplined Saver,2025-12-07 16:57:56.854269,1.5,Rent,essential
+TXN393964,USR002,Disciplined Saver,2025-12-07 17:19:56.854269,12.03,Fashion,non_essential
+TXN844037,USR002,Disciplined Saver,2025-12-08 12:19:56.854269,17.7,Gaming,non_essential
+TXN160426,USR002,Disciplined Saver,2025-12-08 17:53:56.854269,7.4,Utilities,essential
+TXN939767,USR002,Disciplined Saver,2025-12-10 03:38:56.854269,45.43,Dining Out,non_essential
+TXN843826,USR002,Disciplined Saver,2025-12-10 04:45:56.854269,6.4,Rent,essential
+TXN813763,USR002,Disciplined Saver,2025-12-13 09:07:56.854269,16.12,Electronics,non_essential
+TXN459315,USR002,Disciplined Saver,2025-12-13 12:12:56.854269,21.44,Dining Out,non_essential
+TXN901619,USR002,Disciplined Saver,2025-12-14 00:36:56.854269,63.63,Utilities,essential
+TXN437864,USR002,Disciplined Saver,2025-12-14 09:00:56.854269,6.37,Rent,essential
+TXN827213,USR002,Disciplined Saver,2025-12-14 12:14:56.854269,50.93,Utilities,essential
+TXN863187,USR002,Disciplined Saver,2025-12-14 18:29:56.854269,20.25,Rent,essential
+TXN845652,USR002,Disciplined Saver,2025-12-15 10:23:56.854269,9.16,Groceries,essential
+TXN660708,USR002,Disciplined Saver,2025-12-15 12:49:56.854269,25.31,Fashion,non_essential
+TXN823255,USR002,Disciplined Saver,2025-12-15 15:03:56.854269,23.55,Groceries,essential
+TXN645583,USR002,Disciplined Saver,2025-12-15 23:42:56.854269,12.43,Groceries,essential
+TXN604012,USR002,Disciplined Saver,2025-12-16 16:44:56.854269,21.24,Utilities,essential
+TXN702042,USR002,Disciplined Saver,2025-12-16 18:53:56.854269,14.76,Groceries,essential
+TXN474894,USR002,Disciplined Saver,2025-12-17 15:21:56.854269,21.26,Dining Out,non_essential
+TXN192295,USR002,Disciplined Saver,2025-12-20 15:28:56.854269,34.11,Healthcare,essential
+TXN768507,USR002,Disciplined Saver,2025-12-21 00:39:56.854269,71.44,Healthcare,essential
+TXN808340,USR002,Disciplined Saver,2025-12-25 20:39:56.854269,10.82,Gaming,non_essential
+TXN918859,USR002,Disciplined Saver,2025-12-26 12:55:56.854269,110.66,Healthcare,essential
+TXN261169,USR002,Disciplined Saver,2025-12-27 11:02:56.854269,4.21,Utilities,essential
+TXN292800,USR002,Disciplined Saver,2025-12-27 20:14:56.854269,18.62,Electronics,non_essential
+TXN934883,USR002,Disciplined Saver,2025-12-28 19:58:56.854269,26.95,Entertainment,non_essential
+TXN818699,USR002,Disciplined Saver,2025-12-29 13:55:56.854269,25.15,Utilities,essential
+TXN772580,USR002,Disciplined Saver,2025-12-30 12:00:56.854269,12.2,Healthcare,essential
+TXN989455,USR002,Disciplined Saver,2025-12-30 14:44:56.854269,18.1,Gaming,non_essential
+TXN925115,USR002,Disciplined Saver,2025-12-30 15:18:56.854269,15.7,Gaming,non_essential
+TXN143802,USR002,Disciplined Saver,2025-12-31 12:07:56.854269,14.96,Dining Out,non_essential
+TXN189261,USR002,Disciplined Saver,2025-12-31 13:35:56.854269,39.63,Healthcare,essential
+TXN446922,USR002,Disciplined Saver,2026-01-01 10:31:56.854269,26.73,Healthcare,essential
+TXN444295,USR002,Disciplined Saver,2026-01-01 15:28:56.854269,11.54,Transport,essential
+TXN875753,USR002,Disciplined Saver,2026-01-01 23:45:56.854269,41.25,Utilities,essential
+TXN273899,USR002,Disciplined Saver,2026-01-03 16:43:56.854269,25.68,Healthcare,essential
+TXN646699,USR002,Disciplined Saver,2026-01-04 13:45:56.854269,38.49,Groceries,essential
+TXN341162,USR002,Disciplined Saver,2026-01-05 08:10:56.854269,27.52,Entertainment,non_essential
+TXN295984,USR002,Disciplined Saver,2026-01-05 09:09:56.854269,10.35,Utilities,essential
+TXN540186,USR002,Disciplined Saver,2026-01-07 09:43:56.854269,12.83,Healthcare,essential
+TXN541119,USR002,Disciplined Saver,2026-01-07 22:33:56.854269,29.18,Entertainment,non_essential
+TXN479867,USR002,Disciplined Saver,2026-01-08 23:26:56.854269,32.73,Rent,essential
+TXN685766,USR002,Disciplined Saver,2026-01-12 12:06:56.854269,19.75,Healthcare,essential
+TXN638220,USR002,Disciplined Saver,2026-01-12 13:51:56.854269,22.06,Groceries,essential
+TXN197527,USR002,Disciplined Saver,2026-01-13 13:18:56.854269,38.05,Dining Out,non_essential
+TXN106945,USR002,Disciplined Saver,2026-01-14 12:39:56.854269,14.94,Entertainment,non_essential
+TXN616256,USR002,Disciplined Saver,2026-01-14 15:20:56.854269,31.11,Healthcare,essential
+TXN205641,USR002,Disciplined Saver,2026-01-15 13:37:56.854269,17.09,Transport,essential
+TXN704875,USR002,Disciplined Saver,2026-01-17 15:12:56.854269,16.88,Healthcare,essential
+TXN432270,USR002,Disciplined Saver,2026-01-18 11:20:56.854269,48.38,Utilities,essential
+TXN187295,USR002,Disciplined Saver,2026-01-19 10:48:56.854269,30.35,Electronics,non_essential
+TXN577461,USR002,Disciplined Saver,2026-01-22 09:40:56.854269,38.51,Groceries,essential
+TXN294969,USR002,Disciplined Saver,2026-01-22 14:01:56.854269,57.08,Healthcare,essential
+TXN327738,USR002,Disciplined Saver,2026-01-22 19:31:56.854269,20.43,Groceries,essential
+TXN798359,USR002,Disciplined Saver,2026-01-23 19:33:56.854269,34.66,Groceries,essential
+TXN725173,USR002,Disciplined Saver,2026-01-24 18:44:56.854269,15.67,Transport,essential
+TXN141406,USR002,Disciplined Saver,2026-01-25 15:16:56.854269,26.03,Utilities,essential
+TXN294546,USR002,Disciplined Saver,2026-01-26 09:46:56.854269,18.1,Transport,essential
+TXN649526,USR002,Disciplined Saver,2026-01-26 15:12:56.854269,21.08,Entertainment,non_essential
+TXN318877,USR002,Disciplined Saver,2026-01-27 12:00:56.854269,32.33,Groceries,essential
+TXN117094,USR002,Disciplined Saver,2026-01-29 22:38:56.854269,10.44,Rent,essential
+TXN484914,USR002,Disciplined Saver,2026-01-30 13:16:56.854269,107.12,Utilities,essential
+TXN213132,USR002,Disciplined Saver,2026-02-04 12:55:56.854269,8.98,Rent,essential
+TXN499194,USR002,Disciplined Saver,2026-02-04 13:14:56.854269,10.95,Entertainment,non_essential
+TXN954441,USR002,Disciplined Saver,2026-02-05 12:56:56.854269,50.73,Transport,essential
+TXN735022,USR002,Disciplined Saver,2026-02-07 16:17:56.854269,29.84,Electronics,non_essential
+TXN878427,USR002,Disciplined Saver,2026-02-08 10:14:56.854269,33.09,Transport,essential
+TXN405323,USR002,Disciplined Saver,2026-02-09 16:12:56.854269,33.2,Groceries,essential
+TXN576769,USR002,Disciplined Saver,2026-02-10 12:56:56.854269,19.89,Utilities,essential
+TXN756883,USR002,Disciplined Saver,2026-02-11 13:18:56.854269,9.8,Transport,essential
+TXN621800,USR002,Disciplined Saver,2026-02-11 17:29:56.854269,20.86,Gaming,non_essential
+TXN717466,USR002,Disciplined Saver,2026-02-11 20:13:56.854269,14.32,Dining Out,non_essential
+TXN759172,USR002,Disciplined Saver,2026-02-12 01:39:56.854269,32.71,Fashion,non_essential
+TXN804737,USR002,Disciplined Saver,2026-02-12 13:10:56.854269,17.86,Utilities,essential
+TXN607157,USR002,Disciplined Saver,2026-02-13 13:05:56.854269,10.38,Healthcare,essential
+TXN771736,USR002,Disciplined Saver,2026-02-14 16:00:56.854269,15.53,Utilities,essential
+TXN859584,USR002,Disciplined Saver,2026-02-14 23:25:56.854269,27.95,Rent,essential
+TXN811141,USR002,Disciplined Saver,2026-02-15 17:46:56.854269,12.79,Healthcare,essential
+TXN349185,USR002,Disciplined Saver,2026-02-16 14:56:56.854269,10.4,Transport,essential
+TXN104309,USR002,Disciplined Saver,2026-02-17 15:07:56.854269,24.41,Healthcare,essential
+TXN589554,USR002,Disciplined Saver,2026-02-17 17:21:56.854269,22.7,Gaming,non_essential
+TXN238197,USR002,Disciplined Saver,2026-02-19 16:36:56.854269,15.59,Entertainment,non_essential
+TXN986850,USR002,Disciplined Saver,2026-02-20 12:29:56.854269,13.78,Transport,essential
+TXN610268,USR002,Disciplined Saver,2026-02-21 15:53:56.854269,22.56,Electronics,non_essential
+TXN395917,USR002,Disciplined Saver,2026-02-23 11:07:56.854269,6.31,Rent,essential
+TXN923154,USR002,Disciplined Saver,2026-02-26 18:46:56.854269,9.94,Fashion,non_essential
+TXN154127,USR002,Disciplined Saver,2026-02-26 20:36:56.854269,11.3,Utilities,essential
+TXN961639,USR002,Disciplined Saver,2026-02-27 20:38:56.854269,18.05,Dining Out,non_essential
+TXN552760,USR003,Weekend Spurger,2025-11-30 03:54:56.854269,115.44,Fashion,non_essential
+TXN786128,USR003,Weekend Spurger,2025-11-30 06:16:56.854269,293.03,Gaming,non_essential
+TXN453796,USR003,Weekend Spurger,2025-11-30 10:33:56.854269,178.77,Dining Out,non_essential
+TXN171252,USR003,Weekend Spurger,2025-11-30 13:53:56.854269,79.21,Gaming,non_essential
+TXN567604,USR003,Weekend Spurger,2025-11-30 14:43:56.854269,88.66,Gaming,non_essential
+TXN159645,USR003,Weekend Spurger,2025-11-30 17:05:56.854269,40.37,Electronics,non_essential
+TXN694798,USR003,Weekend Spurger,2025-12-03 13:07:56.854269,88.69,Entertainment,non_essential
+TXN612997,USR003,Weekend Spurger,2025-12-04 15:15:56.854269,15.94,Healthcare,essential
+TXN856035,USR003,Weekend Spurger,2025-12-04 23:50:56.854269,26.0,Rent,essential
+TXN811016,USR003,Weekend Spurger,2025-12-05 00:29:56.854269,10.36,Healthcare,essential
+TXN354471,USR003,Weekend Spurger,2025-12-05 08:02:56.854269,136.38,Electronics,non_essential
+TXN740916,USR003,Weekend Spurger,2025-12-05 12:29:56.854269,68.46,Groceries,essential
+TXN244000,USR003,Weekend Spurger,2025-12-06 01:34:56.854269,82.52,Electronics,non_essential
+TXN147800,USR003,Weekend Spurger,2025-12-06 02:48:56.854269,124.13,Dining Out,non_essential
+TXN535320,USR003,Weekend Spurger,2025-12-06 04:48:56.854269,156.35,Dining Out,non_essential
+TXN355479,USR003,Weekend Spurger,2025-12-06 05:28:56.854269,65.3,Dining Out,non_essential
+TXN915437,USR003,Weekend Spurger,2025-12-06 07:24:56.854269,107.69,Electronics,non_essential
+TXN107574,USR003,Weekend Spurger,2025-12-06 08:00:56.854269,90.93,Gaming,non_essential
+TXN397514,USR003,Weekend Spurger,2025-12-06 09:56:56.854269,97.33,Electronics,non_essential
+TXN532046,USR003,Weekend Spurger,2025-12-06 14:28:56.854269,48.5,Electronics,non_essential
+TXN288744,USR003,Weekend Spurger,2025-12-06 15:38:56.854269,91.8,Gaming,non_essential
+TXN539128,USR003,Weekend Spurger,2025-12-06 18:22:56.854269,134.07,Fashion,non_essential
+TXN200331,USR003,Weekend Spurger,2025-12-06 19:33:56.854269,287.41,Gaming,non_essential
+TXN256465,USR003,Weekend Spurger,2025-12-07 02:50:56.854269,193.91,Gaming,non_essential
+TXN776185,USR003,Weekend Spurger,2025-12-07 06:03:56.854269,503.98,Gaming,non_essential
+TXN895248,USR003,Weekend Spurger,2025-12-07 08:51:56.854269,48.72,Electronics,non_essential
+TXN265722,USR003,Weekend Spurger,2025-12-07 10:11:56.854269,180.88,Electronics,non_essential
+TXN707924,USR003,Weekend Spurger,2025-12-07 13:37:56.854269,104.24,Entertainment,non_essential
+TXN916814,USR003,Weekend Spurger,2025-12-07 14:14:56.854269,518.97,Fashion,non_essential
+TXN532637,USR003,Weekend Spurger,2025-12-07 15:47:56.854269,47.15,Dining Out,non_essential
+TXN557037,USR003,Weekend Spurger,2025-12-07 18:03:56.854269,45.98,Entertainment,non_essential
+TXN506145,USR003,Weekend Spurger,2025-12-07 19:11:56.854269,55.73,Entertainment,non_essential
+TXN452207,USR003,Weekend Spurger,2025-12-07 22:12:56.854269,16.46,Fashion,non_essential
+TXN243132,USR003,Weekend Spurger,2025-12-07 23:17:56.854269,59.11,Gaming,non_essential
+TXN443194,USR003,Weekend Spurger,2025-12-08 19:15:56.854269,10.94,Utilities,essential
+TXN546376,USR003,Weekend Spurger,2025-12-09 03:02:56.854269,101.53,Electronics,non_essential
+TXN475815,USR003,Weekend Spurger,2025-12-09 11:08:56.854269,118.32,Dining Out,non_essential
+TXN837290,USR003,Weekend Spurger,2025-12-09 20:55:56.854269,90.1,Utilities,essential
+TXN742254,USR003,Weekend Spurger,2025-12-10 06:44:56.854269,42.96,Rent,essential
+TXN298244,USR003,Weekend Spurger,2025-12-13 00:18:56.854269,56.74,Gaming,non_essential
+TXN644861,USR003,Weekend Spurger,2025-12-13 01:53:56.854269,43.87,Dining Out,non_essential
+TXN722180,USR003,Weekend Spurger,2025-12-13 04:31:56.854269,133.42,Fashion,non_essential
+TXN489967,USR003,Weekend Spurger,2025-12-13 11:30:56.854269,31.31,Dining Out,non_essential
+TXN748680,USR003,Weekend Spurger,2025-12-13 14:10:56.854269,389.62,Entertainment,non_essential
+TXN349461,USR003,Weekend Spurger,2025-12-13 17:10:56.854269,231.26,Dining Out,non_essential
+TXN562305,USR003,Weekend Spurger,2025-12-13 18:08:56.854269,61.85,Electronics,non_essential
+TXN136374,USR003,Weekend Spurger,2025-12-13 19:45:56.854269,22.86,Electronics,non_essential
+TXN416208,USR003,Weekend Spurger,2025-12-13 22:34:56.854269,265.89,Dining Out,non_essential
+TXN252446,USR003,Weekend Spurger,2025-12-13 23:49:56.854269,82.14,Entertainment,non_essential
+TXN447372,USR003,Weekend Spurger,2025-12-14 02:32:56.854269,242.32,Electronics,non_essential
+TXN254228,USR003,Weekend Spurger,2025-12-14 04:42:56.854269,25.14,Electronics,non_essential
+TXN142027,USR003,Weekend Spurger,2025-12-14 08:57:56.854269,55.73,Entertainment,non_essential
+TXN521139,USR003,Weekend Spurger,2025-12-14 09:01:56.854269,90.4,Fashion,non_essential
+TXN737692,USR003,Weekend Spurger,2025-12-14 11:03:56.854269,93.46,Fashion,non_essential
+TXN123643,USR003,Weekend Spurger,2025-12-14 14:12:56.854269,62.8,Fashion,non_essential
+TXN513583,USR003,Weekend Spurger,2025-12-14 15:32:56.854269,148.16,Gaming,non_essential
+TXN158770,USR003,Weekend Spurger,2025-12-14 16:32:56.854269,38.32,Electronics,non_essential
+TXN490941,USR003,Weekend Spurger,2025-12-14 19:24:56.854269,80.33,Fashion,non_essential
+TXN688285,USR003,Weekend Spurger,2025-12-14 20:28:56.854269,99.11,Fashion,non_essential
+TXN535798,USR003,Weekend Spurger,2025-12-14 21:47:56.854269,135.85,Entertainment,non_essential
+TXN534313,USR003,Weekend Spurger,2025-12-14 23:46:56.854269,159.06,Entertainment,non_essential
+TXN618101,USR003,Weekend Spurger,2025-12-15 21:19:56.854269,36.61,Electronics,non_essential
+TXN771670,USR003,Weekend Spurger,2025-12-16 00:19:56.854269,5.89,Rent,essential
+TXN608453,USR003,Weekend Spurger,2025-12-18 04:49:56.854269,55.82,Rent,essential
+TXN956727,USR003,Weekend Spurger,2025-12-18 23:08:56.854269,26.2,Rent,essential
+TXN305888,USR003,Weekend Spurger,2025-12-19 17:02:56.854269,11.04,Transport,essential
+TXN229806,USR003,Weekend Spurger,2025-12-20 00:50:56.854269,311.35,Gaming,non_essential
+TXN468609,USR003,Weekend Spurger,2025-12-20 02:42:56.854269,98.74,Dining Out,non_essential
+TXN464733,USR003,Weekend Spurger,2025-12-20 03:37:56.854269,231.24,Fashion,non_essential
+TXN327538,USR003,Weekend Spurger,2025-12-20 09:33:56.854269,95.01,Gaming,non_essential
+TXN203479,USR003,Weekend Spurger,2025-12-20 12:46:56.854269,468.06,Gaming,non_essential
+TXN975290,USR003,Weekend Spurger,2025-12-20 18:11:56.854269,366.6,Gaming,non_essential
+TXN429546,USR003,Weekend Spurger,2025-12-20 21:48:56.854269,73.76,Gaming,non_essential
+TXN899301,USR003,Weekend Spurger,2025-12-20 22:31:56.854269,195.83,Dining Out,non_essential
+TXN617695,USR003,Weekend Spurger,2025-12-21 00:20:56.854269,150.85,Gaming,non_essential
+TXN427162,USR003,Weekend Spurger,2025-12-21 01:47:56.854269,269.05,Electronics,non_essential
+TXN998392,USR003,Weekend Spurger,2025-12-21 04:12:56.854269,41.6,Entertainment,non_essential
+TXN485290,USR003,Weekend Spurger,2025-12-21 05:43:56.854269,155.84,Entertainment,non_essential
+TXN210280,USR003,Weekend Spurger,2025-12-21 06:43:56.854269,209.92,Entertainment,non_essential
+TXN877447,USR003,Weekend Spurger,2025-12-21 10:06:56.854269,22.04,Electronics,non_essential
+TXN723861,USR003,Weekend Spurger,2025-12-21 13:12:56.854269,34.93,Fashion,non_essential
+TXN901968,USR003,Weekend Spurger,2025-12-21 16:17:56.854269,17.61,Entertainment,non_essential
+TXN598940,USR003,Weekend Spurger,2025-12-21 19:22:56.854269,72.56,Entertainment,non_essential
+TXN811047,USR003,Weekend Spurger,2025-12-22 06:31:56.854269,159.82,Gaming,non_essential
+TXN442838,USR003,Weekend Spurger,2025-12-22 07:43:56.854269,66.81,Healthcare,essential
+TXN571980,USR003,Weekend Spurger,2025-12-22 23:24:56.854269,21.31,Groceries,essential
+TXN840356,USR003,Weekend Spurger,2025-12-23 03:56:56.854269,73.91,Rent,essential
+TXN639764,USR003,Weekend Spurger,2025-12-24 21:36:56.854269,6.66,Transport,essential
+TXN336858,USR003,Weekend Spurger,2025-12-25 22:51:56.854269,23.04,Entertainment,non_essential
+TXN906479,USR003,Weekend Spurger,2025-12-27 04:54:56.854269,86.1,Electronics,non_essential
+TXN352050,USR003,Weekend Spurger,2025-12-27 08:09:56.854269,122.39,Entertainment,non_essential
+TXN556538,USR003,Weekend Spurger,2025-12-27 09:54:56.854269,87.69,Fashion,non_essential
+TXN820219,USR003,Weekend Spurger,2025-12-27 15:16:56.854269,17.22,Dining Out,non_essential
+TXN967412,USR003,Weekend Spurger,2025-12-27 18:51:56.854269,83.82,Dining Out,non_essential
+TXN778346,USR003,Weekend Spurger,2025-12-27 19:27:56.854269,31.7,Entertainment,non_essential
+TXN928028,USR003,Weekend Spurger,2025-12-27 21:16:56.854269,153.81,Gaming,non_essential
+TXN120875,USR003,Weekend Spurger,2025-12-28 00:50:56.854269,120.7,Entertainment,non_essential
+TXN412453,USR003,Weekend Spurger,2025-12-28 01:38:56.854269,42.44,Fashion,non_essential
+TXN217369,USR003,Weekend Spurger,2025-12-28 07:15:56.854269,59.67,Dining Out,non_essential
+TXN650775,USR003,Weekend Spurger,2025-12-28 10:49:56.854269,38.58,Electronics,non_essential
+TXN228216,USR003,Weekend Spurger,2025-12-28 11:38:56.854269,85.61,Dining Out,non_essential
+TXN884727,USR003,Weekend Spurger,2025-12-28 13:51:56.854269,193.27,Entertainment,non_essential
+TXN560823,USR003,Weekend Spurger,2025-12-28 16:17:56.854269,40.91,Dining Out,non_essential
+TXN672255,USR003,Weekend Spurger,2025-12-28 19:20:56.854269,134.73,Gaming,non_essential
+TXN982348,USR003,Weekend Spurger,2025-12-29 04:02:56.854269,58.9,Electronics,non_essential
+TXN194634,USR003,Weekend Spurger,2025-12-29 19:19:56.854269,47.74,Fashion,non_essential
+TXN703779,USR003,Weekend Spurger,2025-12-31 05:20:56.854269,18.44,Rent,essential
+TXN516866,USR003,Weekend Spurger,2026-01-03 01:44:56.854269,39.32,Fashion,non_essential
+TXN449031,USR003,Weekend Spurger,2026-01-03 06:03:56.854269,57.81,Gaming,non_essential
+TXN513869,USR003,Weekend Spurger,2026-01-03 15:19:56.854269,34.53,Entertainment,non_essential
+TXN288085,USR003,Weekend Spurger,2026-01-03 17:37:56.854269,433.45,Gaming,non_essential
+TXN590822,USR003,Weekend Spurger,2026-01-03 18:56:56.854269,92.59,Fashion,non_essential
+TXN248683,USR003,Weekend Spurger,2026-01-03 19:27:56.854269,51.43,Electronics,non_essential
+TXN975355,USR003,Weekend Spurger,2026-01-03 20:31:56.854269,106.82,Dining Out,non_essential
+TXN376002,USR003,Weekend Spurger,2026-01-03 21:18:56.854269,82.28,Entertainment,non_essential
+TXN872663,USR003,Weekend Spurger,2026-01-04 00:20:56.854269,75.43,Dining Out,non_essential
+TXN298096,USR003,Weekend Spurger,2026-01-04 03:03:56.854269,147.13,Entertainment,non_essential
+TXN372864,USR003,Weekend Spurger,2026-01-04 04:30:56.854269,165.01,Gaming,non_essential
+TXN618951,USR003,Weekend Spurger,2026-01-04 05:57:56.854269,58.89,Gaming,non_essential
+TXN579995,USR003,Weekend Spurger,2026-01-04 06:31:56.854269,56.79,Electronics,non_essential
+TXN975512,USR003,Weekend Spurger,2026-01-04 10:11:56.854269,72.24,Fashion,non_essential
+TXN795350,USR003,Weekend Spurger,2026-01-04 11:36:56.854269,14.27,Fashion,non_essential
+TXN444622,USR003,Weekend Spurger,2026-01-04 18:56:56.854269,26.79,Gaming,non_essential
+TXN491704,USR003,Weekend Spurger,2026-01-04 19:25:56.854269,268.67,Gaming,non_essential
+TXN758879,USR003,Weekend Spurger,2026-01-04 23:29:56.854269,335.62,Entertainment,non_essential
+TXN440698,USR003,Weekend Spurger,2026-01-05 02:28:56.854269,73.76,Electronics,non_essential
+TXN521943,USR003,Weekend Spurger,2026-01-05 20:49:56.854269,31.86,Transport,essential
+TXN335122,USR003,Weekend Spurger,2026-01-06 20:43:56.854269,25.76,Transport,essential
+TXN924366,USR003,Weekend Spurger,2026-01-08 00:11:56.854269,1056.91,Entertainment,non_essential
+TXN600296,USR003,Weekend Spurger,2026-01-08 20:41:56.854269,49.19,Utilities,essential
+TXN353524,USR003,Weekend Spurger,2026-01-09 15:41:56.854269,18.13,Utilities,essential
+TXN836727,USR003,Weekend Spurger,2026-01-09 23:47:56.854269,9.35,Utilities,essential
+TXN409153,USR003,Weekend Spurger,2026-01-10 02:12:56.854269,24.9,Dining Out,non_essential
+TXN989838,USR003,Weekend Spurger,2026-01-10 05:26:56.854269,105.93,Entertainment,non_essential
+TXN859813,USR003,Weekend Spurger,2026-01-10 10:37:56.854269,49.15,Electronics,non_essential
+TXN596330,USR003,Weekend Spurger,2026-01-10 18:56:56.854269,28.85,Entertainment,non_essential
+TXN831396,USR003,Weekend Spurger,2026-01-10 19:28:56.854269,53.66,Fashion,non_essential
+TXN559392,USR003,Weekend Spurger,2026-01-10 21:22:56.854269,37.89,Entertainment,non_essential
+TXN731347,USR003,Weekend Spurger,2026-01-10 22:58:56.854269,347.13,Fashion,non_essential
+TXN606346,USR003,Weekend Spurger,2026-01-11 11:42:56.854269,182.24,Gaming,non_essential
+TXN205805,USR003,Weekend Spurger,2026-01-11 12:31:56.854269,89.44,Electronics,non_essential
+TXN373477,USR003,Weekend Spurger,2026-01-11 16:22:56.854269,294.11,Gaming,non_essential
+TXN946007,USR003,Weekend Spurger,2026-01-11 18:02:56.854269,95.76,Electronics,non_essential
+TXN226550,USR003,Weekend Spurger,2026-01-11 19:14:56.854269,45.19,Electronics,non_essential
+TXN400687,USR003,Weekend Spurger,2026-01-13 12:21:56.854269,304.45,Entertainment,non_essential
+TXN945411,USR003,Weekend Spurger,2026-01-14 06:45:56.854269,30.91,Groceries,essential
+TXN702466,USR003,Weekend Spurger,2026-01-14 14:57:56.854269,39.26,Dining Out,non_essential
+TXN253995,USR003,Weekend Spurger,2026-01-15 03:39:56.854269,17.25,Healthcare,essential
+TXN667059,USR003,Weekend Spurger,2026-01-15 16:33:56.854269,9.97,Utilities,essential
+TXN353063,USR003,Weekend Spurger,2026-01-15 23:16:56.854269,29.78,Electronics,non_essential
+TXN881984,USR003,Weekend Spurger,2026-01-16 13:51:56.854269,42.14,Utilities,essential
+TXN962813,USR003,Weekend Spurger,2026-01-17 03:12:56.854269,414.69,Electronics,non_essential
+TXN196729,USR003,Weekend Spurger,2026-01-17 06:05:56.854269,29.4,Entertainment,non_essential
+TXN567836,USR003,Weekend Spurger,2026-01-17 07:13:56.854269,141.23,Entertainment,non_essential
+TXN686120,USR003,Weekend Spurger,2026-01-17 08:37:56.854269,53.49,Entertainment,non_essential
+TXN822487,USR003,Weekend Spurger,2026-01-17 11:28:56.854269,60.96,Entertainment,non_essential
+TXN838747,USR003,Weekend Spurger,2026-01-17 16:08:56.854269,56.04,Entertainment,non_essential
+TXN224535,USR003,Weekend Spurger,2026-01-17 21:23:56.854269,45.1,Electronics,non_essential
+TXN260751,USR003,Weekend Spurger,2026-01-18 00:33:56.854269,93.58,Gaming,non_essential
+TXN408261,USR003,Weekend Spurger,2026-01-18 01:19:56.854269,46.3,Fashion,non_essential
+TXN419987,USR003,Weekend Spurger,2026-01-18 04:59:56.854269,111.76,Gaming,non_essential
+TXN228270,USR003,Weekend Spurger,2026-01-18 06:00:56.854269,86.47,Entertainment,non_essential
+TXN424745,USR003,Weekend Spurger,2026-01-18 08:36:56.854269,74.35,Entertainment,non_essential
+TXN506045,USR003,Weekend Spurger,2026-01-18 21:26:56.854269,43.55,Electronics,non_essential
+TXN803011,USR003,Weekend Spurger,2026-01-18 22:02:56.854269,56.75,Electronics,non_essential
+TXN839893,USR003,Weekend Spurger,2026-01-19 21:53:56.854269,164.73,Dining Out,non_essential
+TXN195446,USR003,Weekend Spurger,2026-01-20 08:16:56.854269,29.99,Transport,essential
+TXN435587,USR003,Weekend Spurger,2026-01-20 20:06:56.854269,9.19,Transport,essential
+TXN680990,USR003,Weekend Spurger,2026-01-21 13:17:56.854269,21.75,Groceries,essential
+TXN784781,USR003,Weekend Spurger,2026-01-22 08:18:56.854269,36.64,Healthcare,essential
+TXN726909,USR003,Weekend Spurger,2026-01-22 10:17:56.854269,23.68,Entertainment,non_essential
+TXN682788,USR003,Weekend Spurger,2026-01-23 21:26:56.854269,31.02,Utilities,essential
+TXN229410,USR003,Weekend Spurger,2026-01-24 04:43:56.854269,52.98,Entertainment,non_essential
+TXN585168,USR003,Weekend Spurger,2026-01-24 09:07:56.854269,142.09,Gaming,non_essential
+TXN394790,USR003,Weekend Spurger,2026-01-24 11:48:56.854269,48.88,Gaming,non_essential
+TXN852677,USR003,Weekend Spurger,2026-01-24 14:51:56.854269,21.24,Fashion,non_essential
+TXN394394,USR003,Weekend Spurger,2026-01-24 15:02:56.854269,24.48,Fashion,non_essential
+TXN390819,USR003,Weekend Spurger,2026-01-24 19:07:56.854269,93.55,Entertainment,non_essential
+TXN372235,USR003,Weekend Spurger,2026-01-25 03:08:56.854269,110.81,Gaming,non_essential
+TXN810656,USR003,Weekend Spurger,2026-01-25 08:44:56.854269,43.66,Gaming,non_essential
+TXN547861,USR003,Weekend Spurger,2026-01-25 10:00:56.854269,150.04,Entertainment,non_essential
+TXN526640,USR003,Weekend Spurger,2026-01-25 13:54:56.854269,23.83,Entertainment,non_essential
+TXN479030,USR003,Weekend Spurger,2026-01-25 14:31:56.854269,85.38,Entertainment,non_essential
+TXN540467,USR003,Weekend Spurger,2026-01-25 16:17:56.854269,34.16,Gaming,non_essential
+TXN699596,USR003,Weekend Spurger,2026-01-25 18:05:56.854269,53.44,Fashion,non_essential
+TXN362127,USR003,Weekend Spurger,2026-01-25 21:58:56.854269,93.5,Gaming,non_essential
+TXN755669,USR003,Weekend Spurger,2026-01-25 22:40:56.854269,45.23,Gaming,non_essential
+TXN935946,USR003,Weekend Spurger,2026-01-25 23:37:56.854269,66.18,Gaming,non_essential
+TXN233730,USR003,Weekend Spurger,2026-01-26 17:50:56.854269,44.93,Groceries,essential
+TXN213253,USR003,Weekend Spurger,2026-01-27 16:12:56.854269,12.66,Healthcare,essential
+TXN348918,USR003,Weekend Spurger,2026-01-28 18:03:56.854269,39.2,Utilities,essential
+TXN333858,USR003,Weekend Spurger,2026-01-29 16:40:56.854269,8.14,Groceries,essential
+TXN681636,USR003,Weekend Spurger,2026-01-30 03:01:56.854269,30.69,Rent,essential
+TXN282605,USR003,Weekend Spurger,2026-01-30 09:18:56.854269,63.64,Utilities,essential
+TXN490437,USR003,Weekend Spurger,2026-01-31 00:51:56.854269,12.46,Fashion,non_essential
+TXN298853,USR003,Weekend Spurger,2026-01-31 07:50:56.854269,47.58,Dining Out,non_essential
+TXN728672,USR003,Weekend Spurger,2026-01-31 08:20:56.854269,142.83,Fashion,non_essential
+TXN760035,USR003,Weekend Spurger,2026-01-31 15:03:56.854269,76.52,Dining Out,non_essential
+TXN795732,USR003,Weekend Spurger,2026-01-31 21:50:56.854269,121.14,Entertainment,non_essential
+TXN622807,USR003,Weekend Spurger,2026-01-31 23:23:56.854269,55.52,Electronics,non_essential
+TXN606773,USR003,Weekend Spurger,2026-02-01 01:44:56.854269,96.47,Electronics,non_essential
+TXN138382,USR003,Weekend Spurger,2026-02-01 04:41:56.854269,79.48,Electronics,non_essential
+TXN345770,USR003,Weekend Spurger,2026-02-01 05:55:56.854269,229.12,Entertainment,non_essential
+TXN983353,USR003,Weekend Spurger,2026-02-01 07:10:56.854269,110.34,Electronics,non_essential
+TXN468653,USR003,Weekend Spurger,2026-02-01 10:33:56.854269,117.93,Entertainment,non_essential
+TXN452713,USR003,Weekend Spurger,2026-02-01 11:39:56.854269,64.75,Electronics,non_essential
+TXN345147,USR003,Weekend Spurger,2026-02-01 16:28:56.854269,60.94,Dining Out,non_essential
+TXN983533,USR003,Weekend Spurger,2026-02-01 17:18:56.854269,63.69,Gaming,non_essential
+TXN224348,USR003,Weekend Spurger,2026-02-01 20:06:56.854269,123.42,Dining Out,non_essential
+TXN306198,USR003,Weekend Spurger,2026-02-01 21:21:56.854269,64.28,Dining Out,non_essential
+TXN839919,USR003,Weekend Spurger,2026-02-01 23:12:56.854269,113.5,Fashion,non_essential
+TXN516814,USR003,Weekend Spurger,2026-02-02 13:55:56.854269,105.67,Utilities,essential
+TXN873644,USR003,Weekend Spurger,2026-02-03 06:19:56.854269,40.32,Utilities,essential
+TXN336444,USR003,Weekend Spurger,2026-02-03 07:21:56.854269,69.35,Fashion,non_essential
+TXN446292,USR003,Weekend Spurger,2026-02-03 14:09:56.854269,235.33,Dining Out,non_essential
+TXN315893,USR003,Weekend Spurger,2026-02-04 10:18:56.854269,14.49,Transport,essential
+TXN518630,USR003,Weekend Spurger,2026-02-05 13:52:56.854269,3.93,Groceries,essential
+TXN834335,USR003,Weekend Spurger,2026-02-05 20:22:56.854269,8.97,Transport,essential
+TXN758592,USR003,Weekend Spurger,2026-02-06 11:17:56.854269,20.15,Dining Out,non_essential
+TXN128015,USR003,Weekend Spurger,2026-02-07 02:29:56.854269,67.95,Gaming,non_essential
+TXN460351,USR003,Weekend Spurger,2026-02-07 03:24:56.854269,91.35,Entertainment,non_essential
+TXN802855,USR003,Weekend Spurger,2026-02-07 07:20:56.854269,344.17,Dining Out,non_essential
+TXN558986,USR003,Weekend Spurger,2026-02-07 10:45:56.854269,116.93,Dining Out,non_essential
+TXN979226,USR003,Weekend Spurger,2026-02-07 11:10:56.854269,75.54,Dining Out,non_essential
+TXN660625,USR003,Weekend Spurger,2026-02-07 12:07:56.854269,174.78,Fashion,non_essential
+TXN386525,USR003,Weekend Spurger,2026-02-07 14:43:56.854269,15.35,Gaming,non_essential
+TXN136118,USR003,Weekend Spurger,2026-02-07 15:45:56.854269,108.69,Dining Out,non_essential
+TXN794723,USR003,Weekend Spurger,2026-02-07 19:41:56.854269,166.78,Electronics,non_essential
+TXN909930,USR003,Weekend Spurger,2026-02-07 23:03:56.854269,27.58,Gaming,non_essential
+TXN195825,USR003,Weekend Spurger,2026-02-08 01:12:56.854269,224.75,Dining Out,non_essential
+TXN960384,USR003,Weekend Spurger,2026-02-08 02:21:56.854269,118.01,Gaming,non_essential
+TXN201295,USR003,Weekend Spurger,2026-02-08 03:56:56.854269,64.57,Dining Out,non_essential
+TXN212914,USR003,Weekend Spurger,2026-02-08 06:32:56.854269,149.34,Entertainment,non_essential
+TXN668016,USR003,Weekend Spurger,2026-02-08 08:13:56.854269,553.66,Electronics,non_essential
+TXN115722,USR003,Weekend Spurger,2026-02-08 11:11:56.854269,104.11,Fashion,non_essential
+TXN169223,USR003,Weekend Spurger,2026-02-08 13:14:56.854269,109.79,Entertainment,non_essential
+TXN329177,USR003,Weekend Spurger,2026-02-08 15:04:56.854269,62.33,Gaming,non_essential
+TXN635849,USR003,Weekend Spurger,2026-02-09 14:24:56.854269,45.61,Entertainment,non_essential
+TXN875165,USR003,Weekend Spurger,2026-02-10 07:28:56.854269,174.91,Electronics,non_essential
+TXN952188,USR003,Weekend Spurger,2026-02-10 12:41:56.854269,45.38,Entertainment,non_essential
+TXN354016,USR003,Weekend Spurger,2026-02-10 14:21:56.854269,95.32,Fashion,non_essential
+TXN524206,USR003,Weekend Spurger,2026-02-13 05:31:56.854269,61.43,Fashion,non_essential
+TXN693083,USR003,Weekend Spurger,2026-02-13 14:59:56.854269,132.05,Entertainment,non_essential
+TXN358779,USR003,Weekend Spurger,2026-02-14 00:47:56.854269,117.56,Entertainment,non_essential
+TXN840880,USR003,Weekend Spurger,2026-02-14 01:40:56.854269,206.44,Fashion,non_essential
+TXN359433,USR003,Weekend Spurger,2026-02-14 05:16:56.854269,59.86,Dining Out,non_essential
+TXN840367,USR003,Weekend Spurger,2026-02-14 09:25:56.854269,72.54,Entertainment,non_essential
+TXN825443,USR003,Weekend Spurger,2026-02-14 13:16:56.854269,41.14,Entertainment,non_essential
+TXN422939,USR003,Weekend Spurger,2026-02-14 14:37:56.854269,63.09,Entertainment,non_essential
+TXN249645,USR003,Weekend Spurger,2026-02-14 19:52:56.854269,121.73,Fashion,non_essential
+TXN423066,USR003,Weekend Spurger,2026-02-14 20:44:56.854269,164.94,Entertainment,non_essential
+TXN201576,USR003,Weekend Spurger,2026-02-14 21:00:56.854269,43.05,Entertainment,non_essential
+TXN786315,USR003,Weekend Spurger,2026-02-14 22:26:56.854269,180.49,Electronics,non_essential
+TXN295454,USR003,Weekend Spurger,2026-02-14 23:23:56.854269,266.27,Dining Out,non_essential
+TXN694639,USR003,Weekend Spurger,2026-02-15 01:28:56.854269,125.3,Gaming,non_essential
+TXN896041,USR003,Weekend Spurger,2026-02-15 03:51:56.854269,404.01,Dining Out,non_essential
+TXN757286,USR003,Weekend Spurger,2026-02-15 04:28:56.854269,48.47,Entertainment,non_essential
+TXN189870,USR003,Weekend Spurger,2026-02-15 06:18:56.854269,33.26,Gaming,non_essential
+TXN601111,USR003,Weekend Spurger,2026-02-15 08:15:56.854269,21.69,Electronics,non_essential
+TXN710738,USR003,Weekend Spurger,2026-02-15 11:42:56.854269,297.92,Gaming,non_essential
+TXN732275,USR003,Weekend Spurger,2026-02-15 13:24:56.854269,151.94,Gaming,non_essential
+TXN550314,USR003,Weekend Spurger,2026-02-15 16:38:56.854269,86.1,Fashion,non_essential
+TXN956526,USR003,Weekend Spurger,2026-02-15 17:20:56.854269,112.61,Fashion,non_essential
+TXN740479,USR003,Weekend Spurger,2026-02-15 18:24:56.854269,36.58,Entertainment,non_essential
+TXN205043,USR003,Weekend Spurger,2026-02-15 19:51:56.854269,636.89,Fashion,non_essential
+TXN976002,USR003,Weekend Spurger,2026-02-15 20:46:56.854269,99.82,Entertainment,non_essential
+TXN833232,USR003,Weekend Spurger,2026-02-15 22:17:56.854269,98.25,Electronics,non_essential
+TXN764563,USR003,Weekend Spurger,2026-02-16 06:01:56.854269,35.9,Rent,essential
+TXN565888,USR003,Weekend Spurger,2026-02-16 08:43:56.854269,132.26,Fashion,non_essential
+TXN972786,USR003,Weekend Spurger,2026-02-17 03:19:56.854269,24.03,Groceries,essential
+TXN988268,USR003,Weekend Spurger,2026-02-19 09:12:56.854269,10.67,Healthcare,essential
+TXN955793,USR003,Weekend Spurger,2026-02-19 19:09:56.854269,131.26,Fashion,non_essential
+TXN954602,USR003,Weekend Spurger,2026-02-21 01:19:56.854269,405.7,Entertainment,non_essential
+TXN510373,USR003,Weekend Spurger,2026-02-21 06:48:56.854269,264.1,Fashion,non_essential
+TXN997845,USR003,Weekend Spurger,2026-02-21 09:44:56.854269,322.0,Dining Out,non_essential
+TXN944178,USR003,Weekend Spurger,2026-02-21 11:55:56.854269,59.8,Electronics,non_essential
+TXN786433,USR003,Weekend Spurger,2026-02-21 12:29:56.854269,40.79,Fashion,non_essential
+TXN251857,USR003,Weekend Spurger,2026-02-21 13:18:56.854269,81.4,Entertainment,non_essential
+TXN782872,USR003,Weekend Spurger,2026-02-21 14:47:56.854269,94.12,Dining Out,non_essential
+TXN811267,USR003,Weekend Spurger,2026-02-21 15:06:56.854269,216.02,Electronics,non_essential
+TXN288358,USR003,Weekend Spurger,2026-02-21 21:30:56.854269,23.24,Fashion,non_essential
+TXN554894,USR003,Weekend Spurger,2026-02-21 23:37:56.854269,306.02,Fashion,non_essential
+TXN821403,USR003,Weekend Spurger,2026-02-22 03:19:56.854269,79.33,Entertainment,non_essential
+TXN586197,USR003,Weekend Spurger,2026-02-22 05:49:56.854269,63.98,Gaming,non_essential
+TXN225829,USR003,Weekend Spurger,2026-02-22 08:00:56.854269,40.06,Fashion,non_essential
+TXN124145,USR003,Weekend Spurger,2026-02-22 09:14:56.854269,23.95,Electronics,non_essential
+TXN775908,USR003,Weekend Spurger,2026-02-22 14:30:56.854269,173.91,Entertainment,non_essential
+TXN848440,USR003,Weekend Spurger,2026-02-22 16:04:56.854269,95.45,Fashion,non_essential
+TXN683071,USR003,Weekend Spurger,2026-02-22 19:25:56.854269,32.07,Gaming,non_essential
+TXN958602,USR003,Weekend Spurger,2026-02-22 23:45:56.854269,31.94,Electronics,non_essential
+TXN481219,USR003,Weekend Spurger,2026-02-23 16:19:56.854269,68.81,Electronics,non_essential
+TXN660046,USR003,Weekend Spurger,2026-02-23 22:42:56.854269,342.14,Fashion,non_essential
+TXN230674,USR003,Weekend Spurger,2026-02-25 18:17:56.854269,16.32,Groceries,essential
+TXN461940,USR003,Weekend Spurger,2026-02-26 21:11:56.854269,6.03,Transport,essential
+TXN526261,USR003,Weekend Spurger,2026-02-28 03:19:56.854269,73.95,Gaming,non_essential
+TXN703263,USR003,Weekend Spurger,2026-02-28 07:10:56.854269,72.37,Gaming,non_essential
+TXN616791,USR003,Weekend Spurger,2026-02-28 08:59:56.854269,10.41,Electronics,non_essential
+TXN866296,USR003,Weekend Spurger,2026-02-28 10:59:56.854269,86.19,Electronics,non_essential
+TXN230748,USR003,Weekend Spurger,2026-02-28 11:44:56.854269,74.83,Electronics,non_essential
+TXN738785,USR003,Weekend Spurger,2026-02-28 19:43:56.854269,157.11,Electronics,non_essential
+TXN900808,USR003,Weekend Spurger,2026-02-28 20:43:56.854269,395.11,Dining Out,non_essential
+TXN470453,USR003,Weekend Spurger,2026-02-28 22:32:56.854269,221.68,Dining Out,non_essential
+TXN230208,USR56,New User,2026-02-28 14:11:11.340003,0.0,Utilities,essential
+TXN780296,USR56,New User,2026-02-28 14:11:39.410865,20000.0,Dining Out,non_essential
